@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bunkerjazz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #0a0a0a 100%);
+            color: #f5f5f5;
+            font-family: 'Source Sans 3', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Smoky jazz atmosphere */
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background:
+                radial-gradient(ellipse at 20% 80%, rgba(139, 69, 19, 0.1) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 20%, rgba(70, 70, 120, 0.15) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 50%, rgba(0, 0, 0, 0.3) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .container {
+            max-width: 800px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .logo {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: clamp(4rem, 15vw, 8rem);
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            background: linear-gradient(180deg, #c9a227 0%, #8b6914 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 0 40px rgba(201, 162, 39, 0.3);
+            margin-bottom: 0.5rem;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 3rem;
+            font-weight: 300;
+        }
+
+        .description {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #ccc;
+            max-width: 600px;
+            margin: 0 auto 3rem;
+            font-weight: 300;
+        }
+
+        .members {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+
+        .member {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(201, 162, 39, 0.2);
+            padding: 0.5rem 1rem;
+            font-size: 0.85rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #aaa;
+            transition: all 0.3s ease;
+        }
+
+        .member:hover {
+            border-color: rgba(201, 162, 39, 0.5);
+            color: #c9a227;
+        }
+
+        .status {
+            display: inline-block;
+            padding: 0.75rem 2rem;
+            border: 1px solid #444;
+            font-size: 0.9rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: #666;
+            margin-bottom: 2rem;
+        }
+
+        .contact {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .contact a {
+            color: #c9a227;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact a:hover {
+            color: #e5c04b;
+        }
+
+        .years {
+            margin-top: 3rem;
+            font-size: 0.8rem;
+            color: #444;
+            letter-spacing: 0.2em;
+        }
+
+        /* Subtle animation */
+        @keyframes flicker {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.95; }
+        }
+
+        .logo {
+            animation: flicker 4s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="logo">Bunkerjazz</h1>
+        <p class="tagline">We Play Jazz</p>
+
+        <p class="description">
+            2011 mit dem Ziel gegründet, den Bunker da zu jazzen, wo herkömmliche Bands
+            sich noch bemühen das Haus zu rocken. In den schmutzigen Clubs und Spelunken
+            unserer Stadt, wo gesoffen, geraucht und Bier verschüttet wird.
+        </p>
+
+        <div class="members">
+            <span class="member">Bass</span>
+            <span class="member">Drums</span>
+            <span class="member">Guitar</span>
+            <span class="member">Percussion</span>
+            <span class="member">Piano</span>
+            <span class="member">Saxophone</span>
+            <span class="member">Trumpet</span>
+        </div>
+
+        <div class="status">Currently on Hiatus</div>
+
+        <p class="contact">
+            Booking & Contact: <a href="mailto:contact@bunkerjazz.com">contact@bunkerjazz.com</a>
+        </p>
+
+        <p class="years">2011 — 2019</p>
+    </div>
+</body>
+</html>
